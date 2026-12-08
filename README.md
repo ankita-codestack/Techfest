@@ -1,16 +1,47 @@
-# React + Vite
+# Techfest IIT Bombay – 3D Interactive Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An immersive, interactive web experience designed for **Techfest, IIT Bombay**, combining modern web technologies, 3D visuals, smooth animations, and dynamic transitions to create an engaging digital experience.
 
-Currently, two official plugins are available:
+## 🚀 Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project explores a creative approach to event website development by bringing the Techfest experience to life through an interactive 3D interface.
 
-## React Compiler
+The website focuses on delivering an immersive browsing experience with visually engaging elements, interactive components, and smooth scrolling animations.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Key Features
 
-## Expanding the ESLint configuration
+- **3D Interactive Experience:** Engaging 3D elements and visually immersive components.
+- **Scroll-Based Animations:** Smooth animations and transitions triggered by scrolling.
+- **Dynamic Transitions:** Seamless navigation and visually appealing page transitions.
+- **Interactive Elements:** Responsive objects and components that enhance user engagement.
+- **Modern UI/UX:** A visually appealing interface designed to reflect the energy and innovation of Techfest.
+- **Responsive Design:** Optimized browsing experience across different screen sizes.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **Frontend:** [HTML, CSS, JavaScript / React.js]
+- **Styling:** [CSS / Tailwind CSS]
+- **3D Graphics:** [Three.js / React Three Fiber]
+- **Animations:** [GSAP / Framer Motion]
+- **Development Tools:** VS Code, Git, GitHub
+
+*Update the technologies above according to the libraries actually used in your project.*
+
+
+
+## 🎯 Project Objective
+
+The objective was to design and develop a visually immersive 3D interactive website for Techfest, IIT Bombay, exploring creative possibilities in modern web development.
+
+The project emphasizes the combination of visual storytelling, interactive design, animation, and user experience to create something beyond a conventional static website.
+
+## 👩‍💻 Developer
+
+**Ankita Sharma**
+
+Computer Science Engineering Student
+
+
+---
+
+*Built with creativity, curiosity, and a passion for interactive web experiences.*
